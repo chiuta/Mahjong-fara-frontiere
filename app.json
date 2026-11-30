@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "mahjong",
   "name": "Mahjong fără frontiere",
-  "version": "2.2.3",
-  "updated": "2026-11-22",
+  "version": "2.2.4",
+  "updated": "2026-11-30",
   "description": "Mahjong fără frontiere: atlas de variante, solitaire cu înțelegeri garantat rezolvabile și mahjong cu 4 jucători contra 3 AI (riichi, Hong Kong, Sichuan). Offline, fără cont, fără rețea.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
   "storageKeys": [
     "mahjong."
   ],
-  "sizeBytes": 1100072,
-  "sha256": "4b0328e35c8c433031ff6746ba32824e99fcd48b7cde5ba98c3154650c4d16dc",
+  "sizeBytes": 1121952,
+  "sha256": "6ded1def3cf16bb2a6363166d51748c838d9c4ba21d4e3b0ce9930d9139bd3ac",
   "csp": {
     "present": true,
     "directives": {
@@ -72,7 +72,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
