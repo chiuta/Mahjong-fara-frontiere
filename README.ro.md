@@ -90,7 +90,7 @@ Deschide `index.html` într-un browser (fără server, fără instalare). Pentru
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 
@@ -98,7 +98,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Rezumat
 
-„Mahjong fără frontiere” este o aplicație HTML offline într-un singur fișier: un atlas de opt variante de mahjong, un solitaire mahjong cu opt aranjamente desenate propriu și mâini construite invers (garantat rezolvabile), și mahjong pe patru locuri împotriva a trei AI-uri euristice în trei variante jucabile — riichi japonez, Hong Kong și Sichuan. MCR, taiwanez, american și pentru trei jucători (sanma) sunt doar în atlas. Piesele sunt desenate în SVG, cu rezervă automată în litere latine când lipsesc glifele chinezești. Interfața este în română, engleză, franceză, italiană, spaniolă, portugheză și germană; și toate textele lungi (atlas, glosar, notele de scor) sunt traduse. AI-ul nu trișează (vede doar informațiile publice și propria mână; o opțiune explicită de învățare „arată mâinile AI” este singura excepție). Fiecare aproximare de regulă este marcată ⚠ în aplicație și în tabelul de mai sus. Fără acces la rețea, fără urmărire; CSP strict. Licență: MIT (vezi LICENSE).
+„Mahjong fără frontiere” este o aplicație HTML offline într-un singur fișier: un atlas de opt variante de mahjong, un solitaire mahjong cu opt aranjamente desenate propriu și mâini construite invers (garantat rezolvabile), și mahjong pe patru locuri împotriva a trei AI-uri euristice în trei variante jucabile — riichi japonez, Hong Kong și Sichuan. MCR, taiwanez, american și pentru trei jucători (sanma) sunt doar în atlas. Piesele sunt desenate în SVG, cu rezervă automată în litere latine când lipsesc glifele chinezești. Interfața este în română, engleză, franceză, italiană, spaniolă, portugheză și germană; și toate textele lungi (atlas, glosar, notele de scor) sunt traduse. AI-ul nu trișează (vede doar informațiile publice și propria mână; o opțiune explicită de învățare „arată mâinile AI” este singura excepție). Fiecare aproximare de regulă este marcată ⚠ în aplicație și în tabelul de mai sus. Fără acces la rețea, fără urmărire; CSP strict. Licență: Apache-2.0 (vezi LICENSE).
 
 ## Funcții noi (v1.1.0)
 

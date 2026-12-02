@@ -87,14 +87,14 @@ Zur Umsetzung und Überprüfung herangezogene Regeln (Wikipedia-Artikel, ohne Te
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`.
+Apache-2.0 — siehe die Datei `LICENSE`.
 
 ## Autor
 
 Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Zusammenfassung
-„Mahjong ohne Grenzen“ ist eine Ein-Datei-HTML-App, offline: ein Atlas von acht Mahjong-Varianten, ein Mahjong-Solitaire mit acht selbst gezeichneten Layouts und rückwärts konstruierten (garantiert lösbaren) Blättern sowie Mahjong zu viert gegen drei heuristische KIs in drei spielbaren Varianten — japanisches Riichi, Hongkong und Sichuan.; auch alle langen Texte (Atlas, Glossar, Wertungshinweise) sind übersetzt. Die Steine werden als SVG gezeichnet, mit automatischem Ersatz durch lateinische Buchstaben, wenn chinesische Glyphen fehlen. Die Oberfläche ist auf Rumänisch, Englisch, Französisch, Italienisch, Spanisch, Portugiesisch, Deutsch und Ungarisch; lange Texte (Atlas, Glossar, Wertungshinweise) gibt es nur auf Rumänisch und Englisch und werden in den anderen Sprachen auf Englisch mit einem kleinen Hinweis angezeigt. Die KI schummelt nicht (sie sieht nur öffentliche Informationen und ihre eigene Hand; eine ausdrückliche Lernoption „KI-Hände zeigen“ ist die einzige Ausnahme). Jede Regelannäherung ist in der App und in der Tabelle oben mit ⚠ gekennzeichnet. Kein Netzwerkzugriff, kein Tracking; strenge CSP. Lizenz: MIT (siehe LICENSE).
+„Mahjong ohne Grenzen“ ist eine Ein-Datei-HTML-App, offline: ein Atlas von acht Mahjong-Varianten, ein Mahjong-Solitaire mit acht selbst gezeichneten Layouts und rückwärts konstruierten (garantiert lösbaren) Blättern sowie Mahjong zu viert gegen drei heuristische KIs in drei spielbaren Varianten — japanisches Riichi, Hongkong und Sichuan.; auch alle langen Texte (Atlas, Glossar, Wertungshinweise) sind übersetzt. Die Steine werden als SVG gezeichnet, mit automatischem Ersatz durch lateinische Buchstaben, wenn chinesische Glyphen fehlen. Die Oberfläche ist auf Rumänisch, Englisch, Französisch, Italienisch, Spanisch, Portugiesisch, Deutsch und Ungarisch; lange Texte (Atlas, Glossar, Wertungshinweise) gibt es nur auf Rumänisch und Englisch und werden in den anderen Sprachen auf Englisch mit einem kleinen Hinweis angezeigt. Die KI schummelt nicht (sie sieht nur öffentliche Informationen und ihre eigene Hand; eine ausdrückliche Lernoption „KI-Hände zeigen“ ist die einzige Ausnahme). Jede Regelannäherung ist in der App und in der Tabelle oben mit ⚠ gekennzeichnet. Kein Netzwerkzugriff, kein Tracking; strenge CSP. Lizenz: Apache-2.0 (siehe LICENSE).
 
 ## Neue Funktionen (v1.1.0)
 
