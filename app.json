@@ -18,8 +18,8 @@
   "storageKeys": [
     "mahjong."
   ],
-  "sizeBytes": 1121952,
-  "sha256": "6ded1def3cf16bb2a6363166d51748c838d9c4ba21d4e3b0ce9930d9139bd3ac",
+  "sizeBytes": 1122008,
+  "sha256": "6a03f94c581edfe7ed07368f82900b6ff5d3239b2f8c1493cdf370c04ebb500b",
   "csp": {
     "present": true,
     "directives": {
