@@ -18,15 +18,15 @@
   "storageKeys": [
     "mahjong."
   ],
-  "sizeBytes": 1155226,
-  "sha256": "b1493d366d9594e1f0d6936746d994a325bc8c9766c9311ddfe467dc61e982a8",
+  "sizeBytes": 1157664,
+  "sha256": "b753ec77e7f5ce393bb3b7443ed77c5e1b73d96a8bd360288755dbc006337934",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "img-src": "'self' data:",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
